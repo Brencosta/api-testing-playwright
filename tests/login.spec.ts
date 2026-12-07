@@ -6,6 +6,6 @@ test("login validado com sucesso", async ({page}) => {
   await page.getByPlaceholder("Password").fill("secret_sauce")
  await expect(page.locator("#user-name")).toHaveValue("standard_user");
   await page.locator("#login-button").click() // atalho pelo css
-  await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html") 
+  await expect(page).L("https://www.saucedemo.com/inventory.html") 
 
 });
